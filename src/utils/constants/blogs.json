@@ -1,0 +1,38 @@
+[
+    {
+        "title": "The Rise of GameFi: How Play-to-Earn is Changing the World",
+        "image": "/assets/blog1.jpg",
+        "author_image": "https://example.com/images/author1.jpg",
+        "author_name": "John Doe",
+        "date_published": "2024-10-05",
+        "description": "Explore the revolutionary shift in gaming economics where players earn real-world value through blockchain technology.",
+        "slug": "the-rise-of-gamefi-how-play-to-earn-is-changing-the-world"
+    },
+    {
+        "title": "Staking 101: Maximizing Your MFX Returns",
+        "image": "/assets/blog2.jpg",
+        "author_image": "https://example.com/images/author2.jpg",
+        "author_name": "Jane Smith",
+        "date_published": "2024-09-28",
+        "description": "A comprehensive guide on how to stake your MetaFurex tokens and earn passive income with high APY.",
+        "slug": "staking-101-maximizing-your-mfx-returns"
+    },
+    {
+        "title": "Why Binance Smart Chain is the Future of Decentralized Gaming",
+        "image": "/assets/blog3.jpg",
+        "author_image": "https://example.com/images/author3.jpg",
+        "author_name": "Chris Martin",
+        "date_published": "2024-09-20",
+        "description": "Understand why we chose BSC for MetaFurex: Low fees, high speed, and a thriving ecosystem.",
+        "slug": "why-binance-smart-chain-is-the-future-of-decentralized-gaming"
+    },
+    {
+        "title": "Top 5 Strategies for Trading NFTs in the Metaverse",
+        "image": "/assets/blog4.jpg",
+        "author_image": "https://example.com/images/author4.jpg",
+        "author_name": "Emily Clark",
+        "date_published": "2024-09-15",
+        "description": "Learn the essential strategies for buying, selling, and flipping in-game assets in the MetaFurex marketplace.",
+        "slug": "top-5-strategies-for-trading-nfts-in-the-metaverse"
+    }
+]
